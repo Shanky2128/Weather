@@ -35,5 +35,5 @@ This app allows users to enter latitude and longitude coordinates and visualize 
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/weather-forecast-app.git
+git clone https://github.com/Shanky2128/Weather.git
 cd weather-forecast-app
